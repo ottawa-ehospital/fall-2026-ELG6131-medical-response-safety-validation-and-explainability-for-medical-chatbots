@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+python-dotenv
+PyJWT
+bcrypt
+httpx
+requests
+openai
+nltk
+mysql-connector-python
+pymysql
+pypdf
